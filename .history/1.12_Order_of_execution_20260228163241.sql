@@ -1,0 +1,9 @@
+explain
+select 
+    cd.name as company_name,
+    count(jpf.job_id) as job_count
+from
+    job_posting_fact jpf
+    left join company_dim cd 
+on jpf.company_id = cd.company_id
+where 

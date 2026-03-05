@@ -1,0 +1,5 @@
+select
+
+from 
+    job_postings_fact as jfp
+    left join

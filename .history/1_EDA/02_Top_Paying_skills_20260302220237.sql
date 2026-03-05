@@ -1,0 +1,5 @@
+/*
+Question: What are the highest-paying skills for data engineers?
+- calculate the median salary for each skill required in data engineer positions?
+- focus on remote positions
+*/

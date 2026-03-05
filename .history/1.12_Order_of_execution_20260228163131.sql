@@ -1,0 +1,3 @@
+explain
+select 
+    cd.name
